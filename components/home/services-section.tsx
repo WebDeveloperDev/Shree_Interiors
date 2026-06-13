@@ -36,19 +36,19 @@ const SERVICE_ICONS: Record<string, LucideIcon> = {
 }
 
 const CATEGORY_COLORS: Record<string, string> = {
-  interior: 'bg-amber-50 border-amber-200',
-  labour: 'bg-green-50 border-green-200',
+  interior: 'bg-white border-border',
+  labour: 'bg-white border-border',
 }
 
 const ICON_COLORS: Record<string, string> = {
-  interior: 'text-amber-700 bg-amber-100',
-  labour: 'text-green-700 bg-green-100',
+  interior: 'text-primary bg-[#f6ebe6]',
+  labour: 'text-emerald-600 bg-emerald-50',
 }
 
 export default function ServicesSection({ services }: { services: Service[] }) {
   return (
     <section className="py-16 bg-background">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-[1680px] px-5 sm:px-6 lg:px-6 xl:px-6">
         {/* Heading */}
         <div className="text-center mb-12">
           <p className="text-sm font-medium text-primary uppercase tracking-widest mb-2">
@@ -64,7 +64,7 @@ export default function ServicesSection({ services }: { services: Service[] }) {
         </div>
 
         {/* Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:gap-6">
           {services.map((service) => {
             const Icon = SERVICE_ICONS[service.slug] ?? Home
             const iconCls = ICON_COLORS[service.category] ?? 'text-primary bg-primary/10'
@@ -72,11 +72,11 @@ export default function ServicesSection({ services }: { services: Service[] }) {
             return (
               <div
                 key={service.id}
-                className={`group relative overflow-hidden rounded-xl border p-6 flex flex-col gap-3 transition-all duration-300 ease-out hover:-translate-y-1 hover:scale-[1.01] hover:shadow-xl ${CATEGORY_COLORS[service.category] ?? 'bg-secondary border-border'}`}
+                className={`group relative overflow-hidden rounded-[24px] border p-6 flex flex-col gap-3 transition-all duration-300 ease-out hover:-translate-y-1 hover:shadow-[0_18px_45px_rgba(17,24,39,0.08)] ${CATEGORY_COLORS[service.category] ?? 'bg-white border-border'}`}
                 style={backgroundImage ? { backgroundImage: `url(${backgroundImage})`, backgroundSize: 'cover', backgroundPosition: 'center' } : undefined}
               >
                 {backgroundImage && (
-                  <div className="absolute inset-0 bg-black/55 transition-colors duration-300 group-hover:bg-black/45" aria-hidden="true" />
+                  <div className="absolute inset-0 bg-black/50 transition-colors duration-300 group-hover:bg-black/42" aria-hidden="true" />
                 )}
                 <div className={`relative z-10 w-11 h-11 rounded-lg flex items-center justify-center ${iconCls}`}>
                   <Icon size={20} />
@@ -91,7 +91,7 @@ export default function ServicesSection({ services }: { services: Service[] }) {
                 </div>
                 <div className="relative z-10 mt-auto pt-3">
                   <a
-                    href={`https://wa.me/917389766396?text=${encodeURIComponent(service.whatsapp_message ?? 'Hello, I am interested in ' + service.name)}`}
+                    href={`https://wa.me/917000956410?text=${encodeURIComponent(service.whatsapp_message ?? 'Hello, I am interested in ' + service.name)}`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className={`inline-flex items-center gap-2 text-sm font-medium transition-colors ${backgroundImage ? 'text-white hover:text-white/90' : 'text-[#25D366] hover:text-[#1ebe5d]'}`}

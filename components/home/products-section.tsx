@@ -15,8 +15,8 @@ interface Product {
 
 export default function ProductsSection({ products }: { products: Product[] }) {
   return (
-    <section className="py-16 bg-secondary">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section className="py-16 bg-[linear-gradient(180deg,#fafaf9,#f7f5f1)]">
+      <div className="mx-auto max-w-[1680px] px-5 sm:px-6 lg:px-6 xl:px-6">
         {/* Heading */}
         <div className="text-center mb-12">
           <p className="text-sm font-medium text-primary uppercase tracking-widest mb-2">
@@ -32,11 +32,11 @@ export default function ProductsSection({ products }: { products: Product[] }) {
         </div>
 
         {/* Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:gap-6">
           {products.map((product) => (
             <div
               key={product.id}
-              className="bg-card rounded-xl border border-border overflow-hidden hover:shadow-lg transition-shadow group"
+              className="group overflow-hidden rounded-[24px] border border-border bg-white shadow-sm transition-all hover:-translate-y-1 hover:shadow-[0_18px_45px_rgba(17,24,39,0.08)]"
             >
               <div className="relative h-48 overflow-hidden bg-muted">
                 {product.image_urls?.[0] ? (
@@ -65,7 +65,7 @@ export default function ProductsSection({ products }: { products: Product[] }) {
                       .map(([k, v]) => (
                         <span
                           key={k}
-                          className="text-xs bg-secondary px-2 py-0.5 rounded-full text-muted-foreground"
+                          className="text-xs bg-secondary px-2 py-0.5 rounded-full text-secondary-foreground"
                         >
                           {v}
                         </span>
@@ -74,7 +74,7 @@ export default function ProductsSection({ products }: { products: Product[] }) {
                 )}
                 <div className="mt-4">
                   <a
-                    href={`https://wa.me/917389766396?text=${encodeURIComponent('Hello, I want to know more about ' + product.name + '.')}`}
+                    href={`https://wa.me/917000956410?text=${encodeURIComponent('Hello, I want to know more about ' + product.name + '.')}`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1.5 text-sm font-medium text-[#25D366] hover:text-[#1ebe5d] transition-colors"

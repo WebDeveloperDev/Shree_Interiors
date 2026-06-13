@@ -3,22 +3,23 @@ import { Phone, Mail, MapPin, Clock } from 'lucide-react'
 
 export default function Footer() {
   const year = new Date().getFullYear()
+  const whatsappHref = 'https://wa.me/917000956410?text=Hello%2C%20I%20am%20interested%20in%20your%20interior%20services.'
 
   return (
-    <footer className="bg-foreground text-primary-foreground">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <footer className="border-t border-border bg-white">
+      <div className="mx-auto max-w-[1680px] px-5 py-12 sm:px-6 lg:px-6 xl:px-6">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {/* Brand */}
           <div className="lg:col-span-1">
             <Link href="/" className="flex flex-col leading-tight mb-4">
-              <span className="font-serif text-xl font-semibold text-accent tracking-wide">
+              <span className="font-serif text-xl font-semibold text-foreground tracking-wide">
                 Shree Interiors
               </span>
-              <span className="text-xs text-primary-foreground/60 tracking-widest uppercase">
+              <span className="text-xs text-muted-foreground tracking-widest uppercase">
                 Premium Interior Solutions
               </span>
             </Link>
-            <p className="text-sm text-primary-foreground/70 leading-relaxed">
+            <p className="text-sm text-muted-foreground leading-relaxed">
               Your trusted partner for modular kitchens, wardrobes, and premium
               interior materials. Quality craftsmanship since years.
             </p>
@@ -26,7 +27,7 @@ export default function Footer() {
 
           {/* Quick Links */}
           <div>
-            <h3 className="font-serif font-semibold text-accent mb-4">Quick Links</h3>
+            <h3 className="font-serif font-semibold text-foreground mb-4">Quick Links</h3>
             <ul className="flex flex-col gap-2">
               {[
                 { href: '/services', label: 'Services' },
@@ -38,7 +39,7 @@ export default function Footer() {
                 <li key={link.href}>
                   <Link
                     href={link.href}
-                    className="text-sm text-primary-foreground/70 hover:text-accent transition-colors"
+                    className="text-sm text-muted-foreground hover:text-primary transition-colors"
                   >
                     {link.label}
                   </Link>
@@ -49,7 +50,7 @@ export default function Footer() {
 
           {/* Services */}
           <div>
-            <h3 className="font-serif font-semibold text-accent mb-4">Our Services</h3>
+            <h3 className="font-serif font-semibold text-foreground mb-4">Our Services</h3>
             <ul className="flex flex-col gap-2">
               {[
                 'Modular Kitchen',
@@ -59,7 +60,7 @@ export default function Footer() {
                 'Beds & Headboards',
               ].map((s) => (
                 <li key={s}>
-                  <span className="text-sm text-primary-foreground/70">{s}</span>
+                  <span className="text-sm text-muted-foreground">{s}</span>
                 </li>
               ))}
             </ul>
@@ -67,35 +68,44 @@ export default function Footer() {
 
           {/* Contact */}
           <div>
-            <h3 className="font-serif font-semibold text-accent mb-4">Contact Us</h3>
+            <h3 className="font-serif font-semibold text-foreground mb-4">Contact Us</h3>
             <ul className="flex flex-col gap-3">
               <li className="flex items-start gap-2.5">
-                <MapPin size={15} className="text-accent mt-0.5 shrink-0" />
-                <span className="text-sm text-primary-foreground/70 leading-relaxed">
-                  123, Main Road, Andheri West,<br />Mumbai – 400053
+                <MapPin size={15} className="text-primary mt-0.5 shrink-0" />
+                <span className="text-sm text-muted-foreground leading-relaxed">
+                  Shop No 5, Balaji parisar,<br />Ayodhya Bypass Rd, CRWS Colony, Nishatpura,<br />Bhopal, Madhya Pradesh 462010
                 </span>
               </li>
               <li className="flex items-center gap-2.5">
-                <Phone size={15} className="text-accent shrink-0" />
+                <Phone size={15} className="text-primary shrink-0" />
                 <a
-                  href="tel:+917389766396"
-                  className="text-sm text-primary-foreground/70 hover:text-accent transition-colors"
+                  href="tel:+917000956410"
+                  className="text-sm text-muted-foreground hover:text-primary transition-colors"
                 >
-                  +91 98765 43210
+                  +91 70009 56410
                 </a>
               </li>
               <li className="flex items-center gap-2.5">
-                <Mail size={15} className="text-accent shrink-0" />
+                <Phone size={15} className="text-primary shrink-0" />
+                <a
+                  href="tel:+919039056548"
+                  className="text-sm text-muted-foreground hover:text-primary transition-colors"
+                >
+                  +91 90390 56548
+                </a>
+              </li>
+              <li className="flex items-center gap-2.5">
+                <Mail size={15} className="text-primary shrink-0" />
                 <a
                   href="mailto:info@shreeinteriors.com"
-                  className="text-sm text-primary-foreground/70 hover:text-accent transition-colors"
+                  className="text-sm text-muted-foreground hover:text-primary transition-colors"
                 >
                   info@shreeinteriors.com
                 </a>
               </li>
               <li className="flex items-center gap-2.5">
-                <Clock size={15} className="text-accent shrink-0" />
-                <span className="text-sm text-primary-foreground/70">
+                <Clock size={15} className="text-primary shrink-0" />
+                <span className="text-sm text-muted-foreground">
                   Mon–Sat: 9:00 AM – 7:00 PM
                 </span>
               </li>
@@ -103,15 +113,15 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-10 pt-6 border-t border-primary-foreground/10 flex flex-col sm:flex-row items-center justify-between gap-3">
-          <p className="text-xs text-primary-foreground/50">
+        <div className="mt-10 flex flex-col items-center justify-between gap-3 border-t border-border pt-6 sm:flex-row">
+          <p className="text-xs text-muted-foreground">
             &copy; {year} Shree Interiors. All rights reserved.
           </p>
           <a
-            href="https://wa.me/917389766396?text=Hello%2C%20I%20am%20interested%20in%20your%20interior%20services."
+            href={whatsappHref}
             target="_blank"
             rel="noopener noreferrer"
-            className="text-xs bg-accent text-foreground px-4 py-2 rounded-full font-medium hover:bg-accent/90 transition-colors"
+            className="rounded-full bg-primary px-4 py-2 text-xs font-medium text-primary-foreground transition-all hover:-translate-y-0.5 hover:bg-primary/90 hover:shadow-md"
           >
             Chat on WhatsApp
           </a>

@@ -13,7 +13,7 @@ interface GalleryItem {
 export default function GallerySection({ items }: { items: GalleryItem[] }) {
   return (
     <section className="py-16 bg-background">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-[1680px] px-5 sm:px-6 lg:px-6 xl:px-6">
         <div className="text-center mb-12">
           <p className="text-sm font-medium text-primary uppercase tracking-widest mb-2">
             Our Work
@@ -26,11 +26,11 @@ export default function GallerySection({ items }: { items: GalleryItem[] }) {
           </p>
         </div>
 
-        <div className="grid grid-cols-2 md:grid-cols-3 gap-3 sm:gap-4">
+        <div className="grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3">
           {items.map((item, i) => (
             <div
               key={item.id}
-              className={`relative overflow-hidden rounded-xl bg-muted group ${i === 0 ? 'col-span-2 row-span-2' : ''}`}
+              className={`group relative overflow-hidden rounded-[24px] border border-border bg-white shadow-sm ${i === 0 ? 'col-span-2 row-span-2' : ''}`}
               style={{ aspectRatio: i === 0 ? '16/9' : '4/3' }}
             >
               <Image
@@ -41,7 +41,7 @@ export default function GallerySection({ items }: { items: GalleryItem[] }) {
                 sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
               />
               <div className="absolute inset-0 bg-foreground/0 group-hover:bg-foreground/30 transition-colors duration-300" />
-              <div className="absolute bottom-0 left-0 right-0 p-3 translate-y-full group-hover:translate-y-0 transition-transform duration-300 bg-gradient-to-t from-foreground/80 to-transparent">
+              <div className="absolute bottom-0 left-0 right-0 p-3 translate-y-full transition-transform duration-300 group-hover:translate-y-0 bg-gradient-to-t from-foreground/80 to-transparent">
                 <p className="text-xs text-primary-foreground font-medium capitalize">{item.category}</p>
                 {item.description && (
                   <p className="text-xs text-primary-foreground/80 line-clamp-1">{item.description}</p>

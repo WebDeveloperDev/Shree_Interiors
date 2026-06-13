@@ -12,8 +12,8 @@ interface Review {
 
 export default function ReviewsSection({ reviews }: { reviews: Review[] }) {
   return (
-    <section className="py-16 bg-secondary">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section className="py-16 bg-[linear-gradient(180deg,#fafaf9,#f6f4ef)]">
+      <div className="mx-auto max-w-[1680px] px-5 sm:px-6 lg:px-6 xl:px-6">
         <div className="text-center mb-12">
           <p className="text-sm font-medium text-primary uppercase tracking-widest mb-2">
             Testimonials
@@ -26,11 +26,11 @@ export default function ReviewsSection({ reviews }: { reviews: Review[] }) {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div className="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3 xl:gap-6">
           {reviews.map((review) => (
             <div
               key={review.id}
-              className="bg-card rounded-xl border border-border p-6 flex flex-col gap-3 hover:shadow-md transition-shadow"
+              className="rounded-[24px] border border-border bg-white p-6 flex flex-col gap-3 shadow-sm transition-all hover:-translate-y-1 hover:shadow-[0_18px_45px_rgba(17,24,39,0.08)]"
             >
               {/* Stars */}
               <div className="flex gap-0.5">
@@ -48,7 +48,7 @@ export default function ReviewsSection({ reviews }: { reviews: Review[] }) {
               </p>
               {/* Author */}
               <div className="flex items-center gap-3 pt-3 border-t border-border">
-                <div className="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-primary-foreground text-sm font-semibold">
+                <div className="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center text-primary text-sm font-semibold">
                   {review.name.charAt(0)}
                 </div>
                 <span className="text-sm font-medium text-foreground">{review.name}</span>

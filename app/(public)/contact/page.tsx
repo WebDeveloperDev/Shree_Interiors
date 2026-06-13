@@ -1,24 +1,34 @@
 import ContactForm from '@/components/contact-form'
-import { MapPin, Phone, Mail, Clock, MessageCircle } from 'lucide-react'
+import { MapPin, Phone, Mail, Clock } from 'lucide-react'
+import { WhatsAppMark } from '@/components/whatsapp-button'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Contact Us – Shree Interiors',
-  description: 'Get in touch with Shree Interiors for modular kitchens, wardrobes, interior materials and more. Call, WhatsApp or visit us.',
+  description: 'Get in touch with Shree Interiors for modular kitchens, wardrobes, interior materials and more. Call, WhatsApp or visit our Bhopal showroom.',
 }
+
+const WHATSAPP_NUMBER = '917000956410'
+const LOCATION_URL = 'https://maps.app.goo.gl/YSGXLC6pYsvCNJRd9'
 
 const CONTACT_INFO = [
   {
     icon: MapPin,
     label: 'Visit Us',
-    value: '123, Main Road, Andheri West, Mumbai – 400053',
-    href: 'https://maps.google.com',
+    value: 'Shop No 5, Balaji parisar, Ayodhya Bypass Rd, CRWS Colony, Nishatpura, Bhopal, Madhya Pradesh 462010',
+    href: LOCATION_URL,
   },
   {
     icon: Phone,
     label: 'Call Us',
-    value: '+91 98765 43210',
-    href: 'tel:+917389766396',
+    value: '+91 70009 56410',
+    href: 'tel:+917000956410',
+  },
+  {
+    icon: Phone,
+    label: 'Alternate Number',
+    value: '+91 90390 56548',
+    href: 'tel:+919039056548',
   },
   {
     icon: Mail,
@@ -88,7 +98,7 @@ export default function ContactPage() {
 
             {/* WhatsApp CTA */}
             <div className="bg-foreground rounded-xl p-6 text-center">
-              <MessageCircle size={32} className="text-[#25D366] mx-auto mb-3" />
+              <WhatsAppMark size={32} className="text-[#25D366] mx-auto mb-3" />
               <h3 className="font-serif text-lg font-semibold text-primary-foreground mb-2">
                 Prefer WhatsApp?
               </h3>
@@ -96,14 +106,30 @@ export default function ContactPage() {
                 Chat with us instantly for quick quotes and consultations.
               </p>
               <a
-                href="https://wa.me/917389766396?text=Hello%2C%20I%20want%20to%20enquire%20about%20your%20services."
+                href={`https://wa.me/${WHATSAPP_NUMBER}?text=Hello%2C%20I%20want%20to%20enquire%20about%20your%20services.`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 bg-[#25D366] text-white px-5 py-2.5 rounded-full font-semibold text-sm hover:bg-[#1ebe5d] transition-all hover:scale-105"
               >
-                <MessageCircle size={16} fill="white" />
+                <WhatsAppMark size={16} />
                 Start WhatsApp Chat
               </a>
+            </div>
+
+            <div className="overflow-hidden rounded-xl border border-border bg-card shadow-sm">
+              <div className="px-6 pt-6 pb-4">
+                <h3 className="font-serif text-lg font-semibold text-foreground">Location Map</h3>
+                <p className="mt-2 text-sm text-muted-foreground">Find us easily using the embedded map below.</p>
+              </div>
+              <div className="aspect-[16/11] w-full bg-muted">
+                <iframe
+                  title="Shree Interiors showroom map"
+                  src="https://www.google.com/maps?q=Shop%20No%205%2C%20Balaji%20parisar%2C%20Ayodhya%20Bypass%20Rd%2C%20CRWS%20Colony%2C%20Nishatpura%2C%20Bhopal%2C%20Madhya%20Pradesh%20462010&output=embed"
+                  className="h-full w-full border-0"
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                />
+              </div>
             </div>
           </div>
 

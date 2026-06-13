@@ -67,7 +67,7 @@ export default async function GalleryPage() {
             Let us create something beautiful for your home too.
           </p>
           <a
-            href="https://wa.me/917389766396?text=Hello%2C%20I%20saw%20your%20gallery%20and%20would%20like%20to%20discuss%20my%20home%20interior."
+            href="https://wa.me/917000956410?text=Hello%2C%20I%20saw%20your%20gallery%20and%20would%20like%20to%20discuss%20my%20home%20interior."
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 bg-[#25D366] text-white px-6 py-3 rounded-full font-semibold text-sm hover:bg-[#1ebe5d] transition-all hover:scale-105"

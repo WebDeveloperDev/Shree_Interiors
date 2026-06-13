@@ -113,7 +113,7 @@ export default async function ServicesPage() {
 
                     <div className="relative z-10 mt-auto">
                       <a
-                        href={`https://wa.me/917389766396?text=${encodeURIComponent(service!.whatsapp_message ?? 'Hello, I am interested in ' + service!.name)}`}
+                        href={`https://wa.me/917000956410?text=${encodeURIComponent(service!.whatsapp_message ?? 'Hello, I am interested in ' + service!.name)}`}
                         target="_blank"
                         rel="noopener noreferrer"
                         className={`inline-flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-medium transition-colors ${backgroundImage ? 'bg-white text-black hover:bg-white/90' : 'bg-[#25D366] text-white hover:bg-[#1ebe5d]'}`}

@@ -81,7 +81,7 @@ export default async function ProductsPage() {
                 )}
 
                 <a
-                  href={`https://wa.me/917389766396?text=${encodeURIComponent('Hello, I want to know more about ' + product.name + '.')}`}
+                  href={`https://wa.me/917000956410?text=${encodeURIComponent('Hello, I want to know more about ' + product.name + '.')}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="mt-4 inline-flex items-center gap-2 bg-[#25D366] text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-[#1ebe5d] transition-colors"
