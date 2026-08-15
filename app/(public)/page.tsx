@@ -4,6 +4,7 @@ import ServicesSection from '@/components/home/services-section'
 import ProductsSection from '@/components/home/products-section'
 import GallerySection from '@/components/home/gallery-section'
 import ReviewsSection from '@/components/home/reviews-section'
+import type { Metadata } from 'next'
 import {
   BadgeCheck,
   Clock3,
@@ -13,6 +14,14 @@ import {
   Sparkles,
 } from 'lucide-react'
 import ContactForm from '@/components/contact-form'
+
+export const metadata: Metadata = {
+  title: 'Shree Interiors Bhopal | Plywood, Interior Design & Wall Paint',
+  description:
+    'Shree Interiors Bhopal supplies plywood, laminates, hardware accessories, modular kitchens, wardrobes, and wall paint solutions for homes and offices in Bhopal.',
+  keywords:
+    'Shree Interiors Bhopal, plywood in Bhopal, interior designers in Bhopal, hardware accessories in Bhopal, wall paint in Bhopal, modular kitchen in Bhopal',
+}
 
 const SHOP_ADDRESS = 'Shop No 5, Balaji parisar, Ayodhya Bypass Rd, CRWS Colony, Nishatpura, Bhopal, Madhya Pradesh 462010'
 const LOCATION_URL = 'https://maps.app.goo.gl/YSGXLC6pYsvCNJRd9'
@@ -77,11 +86,11 @@ function PremiumHeroSection({ heroImage }: { heroImage: string }) {
             </div>
 
             <h1 className="mt-6 max-w-[720px] font-serif text-5xl font-semibold leading-[0.98] tracking-tight text-foreground text-balance sm:text-6xl lg:text-7xl">
-              Talk to us, send a message, or visit the showroom.
+              Plywood, Interior Design & Wall Paint Solutions in Bhopal.
             </h1>
 
             <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted-foreground">
-              Share your requirements and we will help you with interiors, materials, and a quick quote.
+              Shree Interiors Bhopal helps homeowners, builders, and businesses with premium plywood, modular kitchens, wardrobes, hardware accessories, and wall paint services.
             </p>
 
             <div className="mt-9 grid gap-4 sm:grid-cols-2">

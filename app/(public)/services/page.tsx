@@ -14,9 +14,11 @@ import {
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Services – Shree Interiors',
+  title: 'Interior Designers & Wall Paint Services in Bhopal',
   description:
-    'Modular kitchens, wardrobes, TV panels, vanity units, beds, and carpentry labour services by Shree Interiors.',
+    'Hire Shree Interiors Bhopal for modular kitchens, wardrobes, TV panels, vanity units, beds, carpentry labour, and wall paint services in Bhopal.',
+  keywords:
+    'interior designers in Bhopal, modular kitchen in Bhopal, wardrobe in Bhopal, wall paint in Bhopal, carpentry services in Bhopal',
 }
 
 const CATEGORY_LABELS: Record<string, string> = {

@@ -4,8 +4,11 @@ import ReviewForm from '@/components/review-form'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Customer Reviews – Shree Interiors',
-  description: 'Read genuine customer reviews about Shree Interiors. Real experiences from real customers.',
+  title: 'Customer Reviews for Shree Interiors Bhopal',
+  description:
+    'Read genuine customer reviews for Shree Interiors Bhopal and learn why homeowners trust us for plywood, interiors, wall paint, and hardware accessories in Bhopal.',
+  keywords:
+    'Shree Interiors reviews, plywood shop reviews Bhopal, interior company reviews Bhopal',
 }
 
 export default async function ReviewsPage() {

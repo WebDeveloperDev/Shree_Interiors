@@ -4,9 +4,11 @@ import { MessageCircle } from 'lucide-react'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Products – Shree Interiors',
+  title: 'Plywood, Laminates & Hardware Accessories in Bhopal',
   description:
-    'Shop premium plywood, laminates, flush doors, acrylic sheets, hardware, wallpaper and more at Shree Interiors.',
+    'Buy premium plywood, laminates, flush doors, acrylic sheets, hardware accessories, wallpaper and interior materials in Bhopal from Shree Interiors.',
+  keywords:
+    'plywood in Bhopal, laminate dealer in Bhopal, hardware accessories in Bhopal, interior materials in Bhopal, flush doors in Bhopal',
 }
 
 export default async function ProductsPage() {

@@ -4,8 +4,11 @@ import { WhatsAppMark } from '@/components/whatsapp-button'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Contact Us – Shree Interiors',
-  description: 'Get in touch with Shree Interiors for modular kitchens, wardrobes, interior materials and more. Call, WhatsApp or visit our Bhopal showroom.',
+  title: 'Contact Shree Interiors Bhopal',
+  description:
+    'Contact Shree Interiors Bhopal for plywood, interior design services, wall paint solutions, and hardware accessories. Call, WhatsApp or visit our showroom in Nishatpura, Bhopal.',
+  keywords:
+    'contact Shree Interiors Bhopal, interior showroom in Bhopal, hardware shop in Bhopal, plywood shop in Bhopal',
 }
 
 const WHATSAPP_NUMBER = '917000956410'

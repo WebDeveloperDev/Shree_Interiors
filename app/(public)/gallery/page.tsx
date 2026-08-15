@@ -3,8 +3,11 @@ import Image from 'next/image'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Gallery – Shree Interiors',
-  description: 'View our interior project gallery — modular kitchens, wardrobes, TV panels and more completed by Shree Interiors.',
+  title: 'Interior Design Gallery in Bhopal',
+  description:
+    'Explore our Bhopal interior design gallery featuring modular kitchens, wardrobes, TV panels, and premium residential spaces by Shree Interiors.',
+  keywords:
+    'interior design gallery Bhopal, modular kitchen designs in Bhopal, wardrobe designs in Bhopal',
 }
 
 export default async function GalleryPage() {
